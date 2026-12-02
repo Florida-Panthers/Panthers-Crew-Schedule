@@ -7,23 +7,12 @@ X-WR-TIMEZONE:America/New_York
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:recJIBhzyv4JzAl3W@panthers-ent
-DTSTAMP:20261201T052624Z
+DTSTAMP:20261202T010239Z
 DTSTART:20261112T230000Z
 DTEND:20261113T043000Z
 SUMMARY:Panthers vs Detroit Red Wings
 DESCRIPTION:Your Position: Anthem Singer\nIce Crew Call: 6:00 PM\nDance Tea
  m Call: 5:00 PM\nPuck Drop: 7:30 PM\nFlorida Panthers Entertainment\nAmera
- nt Bank Arena | Sunrise FL
-LOCATION:Amerant Bank Arena\, Sunrise\, FL
-END:VEVENT
-BEGIN:VEVENT
-UID:rec16b1WrEvv63PXf@panthers-ent
-DTSTAMP:20261201T052624Z
-DTSTART:20261210T223000Z
-DTEND:20261211T040000Z
-SUMMARY:Panthers vs Pittsburgh Penguins
-DESCRIPTION:Your Position: Anthem Singer\nIce Crew Call: 5:30 PM\nDance Tea
- m Call: 4:30 PM\nPuck Drop: 7:00 PM\nFlorida Panthers Entertainment\nAmera
  nt Bank Arena | Sunrise FL
 LOCATION:Amerant Bank Arena\, Sunrise\, FL
 END:VEVENT
