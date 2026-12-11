@@ -6,8 +6,28 @@ X-WR-CALNAME:Panthers Production — Nick Ramos
 X-WR-TIMEZONE:America/New_York
 METHOD:PUBLISH
 BEGIN:VEVENT
+UID:reci86awIf8749Awp@panthers-prod
+DTSTAMP:20261211T220144Z
+DTSTART:20261214T183000Z
+DTEND:20261215T000000Z
+SUMMARY:Panthers vs World Team Tennis
+DESCRIPTION:Your Position: Shader\nCrew Call: 1:30 PM\nPuck Drop: 1:30 PM\n
+ Florida Panthers Game Presentation\nAmerant Bank Arena | Sunrise FL
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+END:VEVENT
+BEGIN:VEVENT
+UID:recP7OkzZ6JAO9EAu@panthers-prod
+DTSTAMP:20261211T220144Z
+DTSTART:20261215T193000Z
+DTEND:20261216T010000Z
+SUMMARY:Panthers vs World Team Tennis
+DESCRIPTION:Your Position: Shader\nCrew Call: 2:30 PM\nPuck Drop: 2:30 PM\n
+ Florida Panthers Game Presentation\nAmerant Bank Arena | Sunrise FL
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+END:VEVENT
+BEGIN:VEVENT
 UID:recGFteTlfeX4ukQS@panthers-prod
-DTSTAMP:20261211T065830Z
+DTSTAMP:20261211T220144Z
 DTSTART:20261221T213000Z
 DTEND:20261222T030000Z
 SUMMARY:Panthers vs St. Louis Blues
@@ -18,7 +38,7 @@ LOCATION:Amerant Bank Arena\, Sunrise\, FL
 END:VEVENT
 BEGIN:VEVENT
 UID:rece5nAMji2cJrQGa@panthers-prod
-DTSTAMP:20261211T065830Z
+DTSTAMP:20261211T220144Z
 DTSTART:20270116T203000Z
 DTEND:20270117T020000Z
 SUMMARY:Panthers vs Vegas Golden Knights
